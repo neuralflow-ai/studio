@@ -1,0 +1,10 @@
+{
+  "activeConnections": 19,
+  "requestsPerMinute": 54,
+  "currentLoad": 18,
+  "systemHealth": "healthy",
+  "memoryUsage": 44,
+  "cpuUsage": 4890,
+  "alerts": [],
+  "lastUpdated": "2025-08-24T10:17:42.196Z"
+}

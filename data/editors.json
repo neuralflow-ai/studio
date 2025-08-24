@@ -1,0 +1,41 @@
+{
+  "editors": [
+    {
+      "id": "editor_001",
+      "name": "Ahmed Hassan",
+      "expertise": [
+        "Video Editing",
+        "Motion Graphics"
+      ],
+      "available": true,
+      "workload": 0,
+      "rating": 4.8,
+      "completedProjects": 45
+    },
+    {
+      "id": "editor_002",
+      "name": "Fatima Khan",
+      "expertise": [
+        "Thumbnail Design",
+        "Graphics"
+      ],
+      "available": true,
+      "workload": 2,
+      "rating": 4.9,
+      "completedProjects": 67
+    },
+    {
+      "id": "editor_003",
+      "name": "Ali Raza",
+      "expertise": [
+        "Video Editing",
+        "Color Grading"
+      ],
+      "available": false,
+      "workload": 5,
+      "rating": 4.7,
+      "completedProjects": 32
+    }
+  ],
+  "lastUpdated": "2025-08-21T01:09:31.483Z"
+}

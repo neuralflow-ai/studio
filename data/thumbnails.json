@@ -1,0 +1,21 @@
+{
+  "thumbnails": [],
+  "templates": [
+    {
+      "id": "template_001",
+      "name": "Breaking News",
+      "style": "urgent"
+    },
+    {
+      "id": "template_002",
+      "name": "Analysis",
+      "style": "professional"
+    },
+    {
+      "id": "template_003",
+      "name": "Documentary",
+      "style": "cinematic"
+    }
+  ],
+  "lastUpdated": "2025-08-21T01:09:31.484Z"
+}

@@ -1,0 +1,1180 @@
+{
+  "priorityQueue": [],
+  "automatedScheduler": [],
+  "qualityAssurance": [
+    [
+      "rules",
+      {
+        "script_length": {
+          "min": 800,
+          "max": 1200,
+          "weight": 0.3
+        },
+        "readability": {
+          "threshold": 0.7,
+          "weight": 0.2
+        },
+        "fact_accuracy": {
+          "threshold": 0.8,
+          "weight": 0.3
+        },
+        "language_quality": {
+          "threshold": 0.8,
+          "weight": 0.2
+        }
+      }
+    ],
+    [
+      "scores",
+      {}
+    ]
+  ],
+  "performanceMetrics": [
+    [
+      "system_performance",
+      [
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755857356992
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755857417004
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755857477013
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755857537022
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755866917701
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755866977706
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755867924860
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755867984869
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755868044880
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755868104894
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755889738038
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755889798044
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755889976901
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755891102514
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755891162525
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755891222538
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755943571962
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755943632964
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755943692977
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755945412606
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960300827
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960360844
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960420855
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960480884
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960540891
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960600902
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960660906
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960720912
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960780912
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960840921
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960900923
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755960960922
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961020934
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961080949
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961140963
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961200970
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961260979
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961320978
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961380988
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961440994
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961501002
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961561006
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961621019
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961681025
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961741038
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961801045
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961861057
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961921063
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755961981072
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962041086
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962101097
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962210309
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962270321
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962330326
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962390327
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962450332
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962510337
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962570340
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962630351
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962690359
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962750359
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755962810375
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755964974309
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965034313
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965094324
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965154325
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965214336
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965274358
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965334361
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965394365
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965454379
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965514388
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965574395
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965634400
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965694400
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965754405
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965814409
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965874420
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965934433
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755965994448
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966054461
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966114473
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966174481
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966234482
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966294491
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966385955
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966445961
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966541925
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966601927
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966661935
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966721947
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966781948
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966841955
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755966914251
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755967006397
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755967066397
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755967815762
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755967875768
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968015379
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968075379
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968271121
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968331120
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968391133
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968524839
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968584850
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968644857
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968704864
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968764872
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968824884
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968884899
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755968944912
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755969004927
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755969064929
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755969124943
+        },
+        {
+          "avgProcessingTime": 0,
+          "avgQualityScore": 0,
+          "contentProcessedLastHour": 0,
+          "pendingContentCount": 0,
+          "priorityQueueSize": 0,
+          "totalScripts": 0,
+          "recordedAt": 1755969184947
+        }
+      ]
+    ]
+  ],
+  "workflowTemplates": [
+    [
+      "breaking_news",
+      {
+        "priority": "urgent",
+        "processingTime": 2,
+        "requiredSteps": [
+          "script_generation",
+          "copy_check",
+          "graphics",
+          "assignment"
+        ],
+        "autoAssign": true,
+        "qualityChecks": [
+          "fact_check",
+          "language_check",
+          "timing_check"
+        ]
+      }
+    ],
+    [
+      "regular_news",
+      {
+        "priority": "high",
+        "processingTime": 5,
+        "requiredSteps": [
+          "script_generation",
+          "copy_check",
+          "graphics",
+          "assignment"
+        ],
+        "autoAssign": false,
+        "qualityChecks": [
+          "language_check",
+          "timing_check"
+        ]
+      }
+    ],
+    [
+      "feature_story",
+      {
+        "priority": "medium",
+        "processingTime": 10,
+        "requiredSteps": [
+          "script_generation",
+          "copy_check",
+          "graphics",
+          "raw_videos",
+          "assignment"
+        ],
+        "autoAssign": false,
+        "qualityChecks": [
+          "fact_check",
+          "language_check",
+          "timing_check",
+          "visual_check"
+        ]
+      }
+    ],
+    [
+      "entertainment",
+      {
+        "priority": "low",
+        "processingTime": 15,
+        "requiredSteps": [
+          "script_generation",
+          "copy_check",
+          "graphics",
+          "assignment"
+        ],
+        "autoAssign": false,
+        "qualityChecks": [
+          "language_check",
+          "timing_check"
+        ]
+      }
+    ]
+  ],
+  "notificationSystem": [
+    [
+      "rules",
+      {
+        "urgent_content": {
+          "delay": 0,
+          "escalation": 300000
+        },
+        "high_priority": {
+          "delay": 60000,
+          "escalation": 600000
+        },
+        "medium_priority": {
+          "delay": 300000,
+          "escalation": 1800000
+        },
+        "low_priority": {
+          "delay": 900000,
+          "escalation": 3600000
+        }
+      }
+    ],
+    [
+      "pending",
+      {}
+    ]
+  ],
+  "lastUpdated": "2025-08-23T17:13:05.011Z"
+}

@@ -1,0 +1,10 @@
+{
+  "testMessages": [
+    {
+      "id": "test_001",
+      "content": "Sample news content for testing",
+      "timestamp": "2024-01-01T00:00:00Z",
+      "processed": false
+    }
+  ]
+}

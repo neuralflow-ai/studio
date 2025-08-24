@@ -1,0 +1,57 @@
+{
+  "anchors": [
+    {
+      "id": "anchor-001",
+      "name": "Ahmed Hassan",
+      "specialization": [
+        "news",
+        "analysis"
+      ],
+      "availability": "available",
+      "rating": 4.8,
+      "totalAssignments": 45,
+      "languages": [
+        "Urdu",
+        "English"
+      ],
+      "experience": "5 years",
+      "contact": "+92-300-1234567"
+    },
+    {
+      "id": "anchor-002",
+      "name": "Fatima Khan",
+      "specialization": [
+        "interview",
+        "special"
+      ],
+      "availability": "busy",
+      "rating": 4.9,
+      "totalAssignments": 62,
+      "languages": [
+        "Urdu",
+        "English",
+        "Punjabi"
+      ],
+      "experience": "8 years",
+      "contact": "+92-301-2345678"
+    },
+    {
+      "id": "anchor-003",
+      "name": "Muhammad Ali",
+      "specialization": [
+        "news",
+        "sports"
+      ],
+      "availability": "available",
+      "rating": 4.6,
+      "totalAssignments": 38,
+      "languages": [
+        "Urdu",
+        "English"
+      ],
+      "experience": "4 years",
+      "contact": "+92-302-3456789"
+    }
+  ],
+  "lastUpdated": "2025-08-21T01:09:31.860Z"
+}

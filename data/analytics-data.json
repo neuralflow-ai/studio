@@ -1,0 +1,57 @@
+{
+  "overview": {
+    "totalUsers": 0,
+    "totalSessions": 0,
+    "totalPageViews": 0,
+    "avgSessionDuration": 0,
+    "bounceRate": 0
+  },
+  "content": {
+    "scriptsGenerated": 0,
+    "videosProcessed": 0,
+    "thumbnailsCreated": 0,
+    "socialMediaPosts": 0,
+    "contentQualityScore": 0,
+    "moderationStats": {
+      "approved": 0,
+      "rejected": 0,
+      "pending": 0
+    },
+    "avgProcessingTime": 23,
+    "contentCategories": {
+      "news": 60,
+      "entertainment": 15,
+      "sports": 17,
+      "politics": 29
+    },
+    "popularityTrends": {
+      "trending": 15,
+      "stable": 72,
+      "declining": 7
+    },
+    "audienceReach": 6838,
+    "engagementRate": 8
+  },
+  "performance": {
+    "avgResponseTime": 0,
+    "errorRate": 0,
+    "uptime": 99.77329531355406,
+    "memoryUsage": 45,
+    "cpuUsage": 17
+  },
+  "engagement": {
+    "activeUsers": 10,
+    "newUsers": 16,
+    "returningUsers": 21,
+    "userRetention": 83,
+    "avgTimeOnSite": 399,
+    "pagesPerSession": 5,
+    "conversionRate": 12,
+    "socialShares": 76,
+    "commentEngagement": 34,
+    "contentViews": 673,
+    "downloadRate": 33,
+    "userSatisfaction": 85
+  },
+  "lastUpdated": "2025-08-24T10:16:12.083Z"
+}

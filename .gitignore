@@ -1,0 +1,38 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+temp_*.log
+temp_*.txt
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# WhatsApp session data
+auth_info_baileys/
+
+# Backup files
+backups/
+
+# Generated files
+public/generated/
+public/qr-code.png
+public/qr-data.json
+
+# Test files
+qr-test*.png
+
+# OS specific files
+.DS_Store
+Thumbs.db
